@@ -18,7 +18,7 @@
 - Tên giao diện: CYBER CLIP
 - Phiên bản: 1.0.0
 - Nền tảng: React Native – Expo Snack
-- Link Expo:https://snack.expo.dev/@dotrungngocbao/clipboardapp?utm_source
+- Link Expo:  https://snack.expo.dev/@dotrungngocbao/clipboardapp?utm_source
 
 ## 3. Mục tiêu bài tập
 
