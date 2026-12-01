@@ -16,7 +16,7 @@
 ## 2. Link ứng dụng Expo
 
 - Tên ứng dụng: AllertApp
-- Chủ đề giao diện: IRON COMMAND
+- Chủ đề: IRON COMMAND
 - Phiên bản: 1.0.0
 - Link Expo: https://snack.expo.dev/@dotrungngocbao/allertapp
 
@@ -27,8 +27,7 @@ Xây dựng ứng dụng React Native sử dụng Alert API
 của người dùng.
 
 Ứng dụng giúp sinh viên hiểu cách xử lý sự kiện,
-quản lý trạng thái, xây dựng component và sử dụng
-hộp thoại xác nhận trong React Native.
+quản lý trạng thái và tổ chức các component.
 
 ## 4. Yêu cầu bài thực hành
 
@@ -36,51 +35,46 @@ hộp thoại xác nhận trong React Native.
 - Tạo nút Lưu thông tin.
 - Tạo nút Xóa dữ liệu.
 - Tạo nút Thoát.
-- Khi nhấn Lưu thông tin, hiển thị thông báo thành công.
-- Khi nhấn Xóa dữ liệu, hiển thị hộp thoại xác nhận
-  gồm hai lựa chọn Đồng ý và Hủy bỏ.
-- Khi nhấn Thoát, hiển thị hộp thoại xác nhận
-  kết thúc phiên làm việc.
-- Hiển thị kết quả lựa chọn của người dùng
-  trực tiếp trên giao diện.
+- Hiển thị thông báo lưu thành công.
+- Xác nhận trước khi xóa dữ liệu.
+- Xác nhận trước khi kết thúc phiên làm việc.
+- Có hai lựa chọn Đồng ý và Hủy bỏ.
+- Hiển thị kết quả lựa chọn trên giao diện.
 
 ## 5. Các chức năng của ứng dụng
 
 ### 5.1. Lưu thông tin
 
-- Hiển thị thông báo lưu thông tin thành công.
+- Hiển thị thông báo lưu thành công.
 - Cập nhật trạng thái dữ liệu thành Đã lưu.
-- Tăng số lần thực hiện thao tác.
-- Hiển thị kết quả trên giao diện.
-- Ghi nhận vào lịch sử hoạt động.
+- Cập nhật số lần thực hiện thao tác.
+- Hiển thị kết quả và lịch sử hoạt động.
 
 ### 5.2. Xóa dữ liệu
 
-- Hiển thị hộp thoại xác nhận xóa dữ liệu.
-- Nếu chọn Đồng ý, trạng thái dữ liệu được xóa.
-- Nếu chọn Hủy bỏ, dữ liệu được giữ nguyên.
-- Hiển thị kết quả lựa chọn của người dùng.
+- Hiển thị hộp thoại xác nhận.
+- Đồng ý: cập nhật trạng thái thành Chưa lưu.
+- Hủy bỏ: giữ nguyên dữ liệu hiện tại.
+- Hiển thị kết quả lựa chọn.
 
-### 5.3. Thoát ứng dụng
+### 5.3. Thoát
 
-- Hiển thị hộp thoại xác nhận kết thúc phiên làm việc.
-- Nếu chọn Đồng ý, hệ thống chuyển sang Offline.
-- Nếu chọn Hủy bỏ, hệ thống tiếp tục hoạt động.
-- Vô hiệu hóa các nút khi phiên làm việc kết thúc.
+- Hiển thị hộp thoại xác nhận thoát.
+- Đồng ý: kết thúc phiên làm việc.
+- Hủy bỏ: tiếp tục hoạt động.
+- Cập nhật trạng thái Online hoặc Offline.
 
-### 5.4. Các chức năng bổ sung
+### 5.4. Chức năng bổ sung
 
+- Giao diện phong cách IRON COMMAND.
 - Màn hình khởi động Splash Screen.
-- Giao diện IRON COMMAND với tông màu đen và cam.
-- Hiển thị thẻ thông tin sinh viên.
-- Thống kê số lần thực hiện thao tác.
+- Hiệu ứng chuyển động Animated.
+- Hiển thị thông tin sinh viên.
+- Thống kê số lần thao tác.
 - Hiển thị trạng thái dữ liệu.
-- Hiển thị trạng thái Online và Offline.
-- Hiệu ứng chuyển động khi nhấn nút.
-- Hiệu ứng chuyển động của biểu tượng hệ thống.
-- Lịch sử các thao tác đã thực hiện.
-- Cho phép bắt đầu phiên làm việc mới.
-- Hỗ trợ hộp thoại xác nhận trên Web.
+- Hiển thị lịch sử hoạt động.
+- Bắt đầu phiên làm việc mới.
+- Hỗ trợ hộp thoại trên Web.
 
 ## 6. Công nghệ sử dụng
 
@@ -101,243 +95,209 @@ hộp thoại xác nhận trong React Native.
 - Expo Vector Icons
 
 Ứng dụng sử dụng Alert.alert() trên Android và iOS.
-Trên nền tảng Web, ứng dụng sử dụng Modal để
-hiển thị hộp thoại thông báo và xác nhận.
+Trên Web, ứng dụng sử dụng Modal để hiển thị
+hộp thoại thông báo và xác nhận.
 
 ## 7. Cấu trúc thư mục
 
-    React-Native/
+    React-Native-BanhMi/
     └── Bai03/
         └── Bt01/
-            ├── components/
-            │   ├── Header.js
-            │   ├── HeroSection.js
-            │   ├── StudentInfo.js
-            │   ├── StatusCard.js
-            │   ├── ActionButton.js
-            │   ├── ConfirmDialog.js
-            │   ├── ResultCard.js
-            │   ├── HistoryList.js
-            │   ├── SplashScreen.js
-            │   └── Footer.js
-            ├── utils/
-            │   └── alertService.js
+            ├── allertapp/
+            │   ├── assets/
+            │   ├── components/
+            │   │   ├── Header.js
+            │   │   ├── HeroSection.js
+            │   │   ├── StudentInfo.js
+            │   │   ├── StatusCard.js
+            │   │   ├── ActionButton.js
+            │   │   ├── ConfirmDialog.js
+            │   │   ├── ResultCard.js
+            │   │   ├── HistoryList.js
+            │   │   ├── SplashScreen.js
+            │   │   └── Footer.js
+            │   ├── utils/
+            │   │   └── alertService.js
+            │   ├── App.js
+            │   ├── app.json
+            │   ├── index.js
+            │   ├── LICENSE
+            │   ├── package.json
+            │   └── theme.js
             ├── images/
-            │   ├── 01_CauTrucThuMuc.png
-            │   ├── 02_App.png
-            │   ├── 03_AlertService.png
-            │   ├── 04_GiaoDienChinh.png
-            │   ├── 05_LuuThongTin.png
-            │   ├── 06_KetQuaLuu.png
-            │   ├── 07_XacNhanXoa.png
-            │   ├── 08_HuyXoa.png
-            │   ├── 09_DongYXoa.png
-            │   ├── 10_XacNhanThoat.png
-            │   ├── 11_HuyThoat.png
-            │   ├── 12_DongYThoat.png
-            │   ├── 13_LichSuThaoTac.png
-            │   ├── 14_PhienMoi.png
-            │   └── 15_AlertExpoGo.png
-            ├── App.js
-            ├── theme.js
-            ├── package.json
+            ├── 07_XacNhanXoa.png
+            ├── 08_HuyXoa.png
             └── README.md
 
-## 8. Mô tả các tập tin mã nguồn
+## 8. Mô tả các component
 
 | Tập tin | Chức năng |
 |---|---|
-| App.js | Quản lý trạng thái và kết hợp các component |
-| theme.js | Quản lý màu sắc, thông tin và cấu hình giao diện |
-| Header.js | Hiển thị tiêu đề và trạng thái hệ thống |
-| HeroSection.js | Hiển thị trung tâm điều khiển |
+| App.js | Quản lý trạng thái và ghép component |
+| theme.js | Cấu hình màu sắc và thông tin |
+| Header.js | Hiển thị tiêu đề ứng dụng |
+| HeroSection.js | Trung tâm điều khiển |
 | StudentInfo.js | Hiển thị thông tin sinh viên |
-| StatusCard.js | Thống kê số thao tác và trạng thái |
-| ActionButton.js | Xây dựng các nút Lưu, Xóa và Thoát |
-| ConfirmDialog.js | Hiển thị hộp thoại xác nhận trên Web |
+| StatusCard.js | Thống kê trạng thái hệ thống |
+| ActionButton.js | Các nút chức năng |
+| ConfirmDialog.js | Hộp thoại xác nhận trên Web |
 | ResultCard.js | Hiển thị kết quả thao tác |
 | HistoryList.js | Hiển thị lịch sử hoạt động |
-| SplashScreen.js | Hiển thị màn hình khởi động |
-| Footer.js | Hiển thị thông tin cuối ứng dụng |
-| alertService.js | Xử lý thông báo bằng Alert API |
-| package.json | Khai báo các thư viện sử dụng |
+| SplashScreen.js | Màn hình khởi động |
+| Footer.js | Thông tin cuối ứng dụng |
+| alertService.js | Xử lý Alert API |
+| package.json | Khai báo thư viện |
 
 ## 9. Hình ảnh thực hiện
 
-### 9.1. Cấu trúc thư mục dự án
+### 9.1. Cấu trúc thư mục
 
-Tổ chức mã nguồn thành các component riêng biệt,
-giúp dễ dàng quản lý và bảo trì ứng dụng.
+Tổ chức mã nguồn thành các component riêng biệt.
 
-![CauTrucThuMuc](images/01_CauTrucThuMuc.png)
+![CauTrucThuMuc](./images/01_CauTrucThuMuc.png)
 
 ### 9.2. Mã nguồn App.js
 
-Tập tin App.js quản lý trạng thái, xử lý sự kiện
-và kết hợp các component thành giao diện hoàn chỉnh.
+Quản lý trạng thái và kết hợp các component.
 
-![App](images/02_App.png)
+![App](./images/02_App.png)
 
 ### 9.3. Mã nguồn Alert API
 
 Sử dụng Alert.alert() để hiển thị thông báo
-và xác nhận lựa chọn của người dùng.
+và xác nhận thao tác của người dùng.
 
-![AlertService](images/03_AlertService.png)
+![AlertService](./images/03_AlertService.png)
 
-### 9.4. Giao diện chính của ứng dụng
+### 9.4. Giao diện chính
 
-Giao diện IRON COMMAND hiển thị thông tin sinh viên,
-trạng thái hệ thống và các nút chức năng.
+Hiển thị giao diện IRON COMMAND, thông tin
+sinh viên và các nút chức năng.
 
-![GiaoDienChinh](images/04_GiaoDienChinh.png)
+![GiaoDienChinh](./images/04_GiaoDienChinh.png)
 
-### 9.5. Thông báo lưu thông tin thành công
+### 9.5. Thông báo lưu thành công
 
-Khi nhấn nút Lưu thông tin, ứng dụng hiển thị
-hộp thoại thông báo lưu thành công.
+Khi nhấn Lưu thông tin, ứng dụng hiển thị
+hộp thoại thông báo thành công.
 
-![LuuThongTin](images/05_LuuThongTin.png)
+![LuuThongTin](./images/05_LuuThongTin.png)
 
 ### 9.6. Kết quả lưu thông tin
 
-Sau khi đóng hộp thoại, ứng dụng hiển thị
-trạng thái Đã lưu và kết quả thao tác thành công.
+Cập nhật trạng thái dữ liệu thành Đã lưu.
 
-![KetQuaLuu](images/06_KetQuaLuu.png)
+![KetQuaLuu](./images/06_KetQuaLuu.png)
 
 ### 9.7. Hộp thoại xác nhận xóa dữ liệu
 
-Khi nhấn nút Xóa dữ liệu, ứng dụng hiển thị
-hai lựa chọn Đồng ý và Hủy bỏ.
+Hiển thị hai lựa chọn Đồng ý và Hủy bỏ.
 
-![XacNhanXoa](images/07_XacNhanXoa.png)
+![XacNhanXoa](./07_XacNhanXoa.png)
 
 ### 9.8. Kết quả hủy xóa dữ liệu
 
-Khi chọn Hủy bỏ, ứng dụng giữ nguyên dữ liệu
-và hiển thị thông báo Đã hủy xóa dữ liệu.
+Dữ liệu được giữ nguyên khi chọn Hủy bỏ.
 
-![HuyXoa](images/08_HuyXoa.png)
+![HuyXoa](./08_HuyXoa.png)
 
 ### 9.9. Kết quả đồng ý xóa dữ liệu
 
-Khi chọn Đồng ý, ứng dụng cập nhật trạng thái
-dữ liệu thành Chưa lưu và thông báo xóa thành công.
+Cập nhật trạng thái thành Chưa lưu và
+hiển thị thông báo xóa thành công.
 
-![DongYXoa](images/09_DongYXoa.png)
+![DongYXoa](./images/09_DongYXoa.png)
 
 ### 9.10. Hộp thoại xác nhận thoát
 
-Khi nhấn nút Thoát, ứng dụng yêu cầu người dùng
-xác nhận kết thúc phiên làm việc.
+Hiển thị yêu cầu xác nhận kết thúc phiên làm việc.
 
-![XacNhanThoat](images/10_XacNhanThoat.png)
+![XacNhanThoat](./images/10_XacNhanThoat.png)
 
 ### 9.11. Kết quả hủy thoát
 
-Khi chọn Hủy bỏ, hệ thống vẫn ở trạng thái Online
-và tiếp tục hoạt động bình thường.
+Hệ thống vẫn tiếp tục hoạt động ở trạng thái Online.
 
-![HuyThoat](images/11_HuyThoat.png)
+![HuyThoat](./images/11_HuyThoat.png)
 
 ### 9.12. Kết quả đồng ý thoát
 
-Khi chọn Đồng ý, hệ thống chuyển sang Offline
-và vô hiệu hóa các nút chức năng.
+Hệ thống chuyển sang Offline và vô hiệu hóa
+các nút chức năng.
 
-![DongYThoat](images/12_DongYThoat.png)
+![DongYThoat](./images/12_DongYThoat.png)
 
 ### 9.13. Lịch sử thao tác
 
-Hiển thị danh sách các thao tác đã thực hiện,
-kèm theo thời gian và trạng thái tương ứng.
+Hiển thị danh sách các thao tác đã thực hiện
+và thời gian tương ứng.
 
-![LichSuThaoTac](images/13_LichSuThaoTac.png)
+![LichSuThaoTac](./images/13_LichSuThaoTac.png)
 
 ### 9.14. Bắt đầu phiên làm việc mới
 
-Khôi phục trạng thái hệ thống về Online,
-đặt lại bộ đếm và lịch sử thao tác.
+Khôi phục hệ thống về trạng thái Online.
 
-![PhienMoi](images/14_PhienMoi.png)
+![PhienMoi](./images/14_PhienMoi.png)
 
-### 9.15. Sử dụng Alert API trên Expo Go
+### 9.15. Alert API trên Expo Go
 
-Minh họa hộp thoại Alert API gốc khi chạy
-ứng dụng trên thiết bị di động.
+Hiển thị hộp thoại Alert API trên thiết bị di động.
 
-![AlertExpoGo](images/15_AlertExpoGo.png)
+![AlertExpoGo](./images/15_AlertExpoGo.png)
 
 ## 10. Hướng dẫn chạy ứng dụng
 
-### 10.1. Chạy trên trình duyệt
+### Chạy trên Web
 
-1. Truy cập đường link Expo Snack:
-
-   https://snack.expo.dev/@dotrungngocbao/allertapp
-
+1. Truy cập link Expo Snack.
 2. Chọn chế độ Web.
 3. Chờ ứng dụng khởi động.
 4. Thực hiện các thao tác Lưu, Xóa và Thoát.
-5. Quan sát kết quả hiển thị trên giao diện.
+5. Quan sát kết quả trên giao diện.
 
-### 10.2. Chạy trên điện thoại
+### Chạy trên điện thoại
 
-1. Cài đặt ứng dụng Expo Go.
-2. Mở dự án AllertApp trên Expo Snack.
+1. Cài đặt Expo Go.
+2. Mở ứng dụng AllertApp trên Expo Snack.
 3. Chọn My Device.
-4. Quét mã QR bằng điện thoại.
-5. Chờ ứng dụng khởi động.
-6. Kiểm tra các hộp thoại Alert API.
+4. Quét mã QR.
+5. Kiểm tra các chức năng và hộp thoại Alert.
 
 ## 11. Kiểm tra chức năng
 
-| STT | Nội dung kiểm tra | Kết quả mong đợi |
+| STT | Chức năng | Kết quả mong đợi |
 |---|---|---|
-| 1 | Hiển thị tiêu đề ứng dụng | IRON COMMAND |
-| 2 | Nhấn Lưu thông tin | Thông báo thành công |
-| 3 | Nhấn Xóa dữ liệu | Hiển thị xác nhận |
-| 4 | Chọn Hủy bỏ khi xóa | Giữ nguyên dữ liệu |
-| 5 | Chọn Đồng ý khi xóa | Cập nhật thành Chưa lưu |
-| 6 | Nhấn Thoát | Hiển thị xác nhận |
-| 7 | Chọn Hủy bỏ khi thoát | Hệ thống Online |
-| 8 | Chọn Đồng ý khi thoát | Hệ thống Offline |
-| 9 | Hiển thị kết quả thao tác | Cập nhật giao diện |
-| 10 | Hiển thị lịch sử | Ghi nhận các thao tác |
-| 11 | Bắt đầu phiên mới | Khôi phục trạng thái |
-| 12 | Sử dụng Alert API | Hiển thị hộp thoại trên thiết bị |
+| 1 | Lưu thông tin | Thông báo thành công |
+| 2 | Xác nhận xóa | Hiển thị hộp thoại |
+| 3 | Hủy xóa | Giữ nguyên dữ liệu |
+| 4 | Đồng ý xóa | Chuyển thành Chưa lưu |
+| 5 | Xác nhận thoát | Hiển thị hộp thoại |
+| 6 | Hủy thoát | Hệ thống Online |
+| 7 | Đồng ý thoát | Hệ thống Offline |
+| 8 | Hiển thị kết quả | Cập nhật giao diện |
+| 9 | Lịch sử thao tác | Ghi nhận hoạt động |
+| 10 | Bắt đầu phiên mới | Khôi phục trạng thái |
 
 ## 12. Kết quả thực hiện
 
-Ứng dụng được xây dựng với các chức năng:
+Ứng dụng được xây dựng với ba chức năng chính:
+Lưu thông tin, Xóa dữ liệu và Thoát.
 
-- Giao diện trực quan theo phong cách IRON COMMAND.
-- Hiển thị đầy đủ thông tin sinh viên.
-- Có ba nút Lưu thông tin, Xóa dữ liệu và Thoát.
-- Sử dụng Alert API để thông báo và xác nhận.
-- Xử lý các lựa chọn Đồng ý và Hủy bỏ.
-- Hiển thị kết quả lựa chọn trên giao diện.
-- Cập nhật trạng thái hệ thống.
-- Thống kê và hiển thị lịch sử thao tác.
-- Tổ chức mã nguồn thành các component riêng biệt.
+Kết quả lựa chọn được hiển thị trên giao diện,
+kèm theo thống kê và lịch sử hoạt động.
 
 Dữ liệu được quản lý bằng useState trong phiên
-làm việc, không sử dụng cơ sở dữ liệu và không
-lưu trữ vĩnh viễn.
+làm việc, không sử dụng cơ sở dữ liệu.
 
 Chức năng Thoát kết thúc phiên làm việc trong
 ứng dụng, không đóng trình duyệt hoặc hệ điều hành.
 
 ## 13. Kết luận
 
-Thông qua bài thực hành, sinh viên hiểu được
-cách sử dụng Alert API trong React Native,
-cách xử lý sự kiện và quản lý trạng thái.
-
-Đồng thời, bài tập giúp nâng cao kỹ năng thiết kế
-giao diện, xây dựng component, sử dụng hiệu ứng
-chuyển động và tổ chức mã nguồn ứng dụng.
+Bài thực hành giúp sinh viên hiểu cách sử dụng
+Alert API, xử lý sự kiện, quản lý trạng thái
+và xây dựng component trong React Native.
 
 ---
 
