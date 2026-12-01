@@ -370,7 +370,7 @@ Khi chiều rộng vùng hiển thị từ 800 dp trở lên, ứng dụng tự 
 
 Danh sách sáu sản phẩm được bố trí phù hợp với màn hình rộng.
 
-![BaCot](images/08_BaCot.png)
+![BaCot](images/08_BaCot_Moi.png)
 
 ### 10.4. Chức năng tìm kiếm ô tô
 
