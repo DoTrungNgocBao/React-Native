@@ -164,22 +164,19 @@ Quản lý trạng thái và kết hợp các component.
 
 ### 9.3. Mã nguồn Alert API
 
-Sử dụng Alert.alert() để hiển thị thông báo
-và xác nhận thao tác của người dùng.
+Sử dụng Alert.alert() để hiển thị thông báo và xác nhận.
 
 ![AlertService](./images/03_AlertService.png)
 
 ### 9.4. Giao diện chính
 
-Hiển thị giao diện IRON COMMAND, thông tin
-sinh viên và các nút chức năng.
+Hiển thị giao diện IRON COMMAND và các nút chức năng.
 
 ![GiaoDienChinh](./images/04_GiaoDienChinh.png)
 
 ### 9.5. Thông báo lưu thành công
 
-Khi nhấn Lưu thông tin, ứng dụng hiển thị
-hộp thoại thông báo thành công.
+Hiển thị thông báo khi nhấn Lưu thông tin.
 
 ![LuuThongTin](./images/05_LuuThongTin.png)
 
@@ -193,56 +190,53 @@ Cập nhật trạng thái dữ liệu thành Đã lưu.
 
 Hiển thị hai lựa chọn Đồng ý và Hủy bỏ.
 
-![XacNhanXoa](./07_XacNhanXoa.png)
+![XacNhanXoa](./images/07_XacNhanXoa.png)
 
 ### 9.8. Kết quả hủy xóa dữ liệu
 
-Dữ liệu được giữ nguyên khi chọn Hủy bỏ.
+Giữ nguyên dữ liệu khi chọn Hủy bỏ.
 
-![HuyXoa](./08_HuyXoa.png)
+![HuyXoa](./images/08_HuyXoa.png)
 
 ### 9.9. Kết quả đồng ý xóa dữ liệu
 
-Cập nhật trạng thái thành Chưa lưu và
-hiển thị thông báo xóa thành công.
+Hiển thị thông báo xóa dữ liệu thành công.
 
 ![DongYXoa](./images/09_DongYXoa.png)
 
 ### 9.10. Hộp thoại xác nhận thoát
 
-Hiển thị yêu cầu xác nhận kết thúc phiên làm việc.
+Xác nhận kết thúc phiên làm việc.
 
 ![XacNhanThoat](./images/10_XacNhanThoat.png)
 
 ### 9.11. Kết quả hủy thoát
 
-Hệ thống vẫn tiếp tục hoạt động ở trạng thái Online.
+Hệ thống tiếp tục hoạt động.
 
 ![HuyThoat](./images/11_HuyThoat.png)
 
 ### 9.12. Kết quả đồng ý thoát
 
-Hệ thống chuyển sang Offline và vô hiệu hóa
-các nút chức năng.
+Hệ thống chuyển sang trạng thái Offline.
 
 ![DongYThoat](./images/12_DongYThoat.png)
 
 ### 9.13. Lịch sử thao tác
 
-Hiển thị danh sách các thao tác đã thực hiện
-và thời gian tương ứng.
+Hiển thị lịch sử hoạt động của người dùng.
 
 ![LichSuThaoTac](./images/13_LichSuThaoTac.png)
 
 ### 9.14. Bắt đầu phiên làm việc mới
 
-Khôi phục hệ thống về trạng thái Online.
+Khôi phục trạng thái hoạt động của hệ thống.
 
 ![PhienMoi](./images/14_PhienMoi.png)
 
 ### 9.15. Alert API trên Expo Go
 
-Hiển thị hộp thoại Alert API trên thiết bị di động.
+Hiển thị hộp thoại Alert trên thiết bị di động.
 
 ![AlertExpoGo](./images/15_AlertExpoGo.png)
 
