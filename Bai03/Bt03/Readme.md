@@ -140,7 +140,7 @@ Chức năng:
 
 Hình ảnh mã nguồn:
 
-![ScreenInfo](images/03_ScreenInfo.png)
+![ScreenInfo](images/03_ScreenInfo_Moi.png)
 
 ### 7.4. ProductCard.js
 
