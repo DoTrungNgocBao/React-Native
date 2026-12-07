@@ -8,3 +8,5 @@
 - [Bài tập 03 – ScreenApp (AUTO WORLD)](Bt03)
 - [Bài tập 04 – ProfileApp (BLACK DIAMOND)](Bt04)
 - [Bài tập 05 – DeviceStateApp (SYSTEM MONITOR PRO)](Bt05)
+- [Bài tập 06 – OfflineNoteApp (GALAXY NOTES)](Bt06)
+- 
